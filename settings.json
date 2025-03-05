@@ -1,0 +1,194 @@
+{
+  "window.titleBarStyle": "custom",
+  "workbench.settings.applyToAllProfiles": [
+    "editor.fontSize",
+    "editor.fontFamily",
+    "vim.leader",
+    "vim.highlightedyank.color",
+    "vim.highlightedyank.duration",
+    "vim.highlightedyank.enable",
+    "vim.hlsearch",
+    "vim.ignorecase",
+    "vim.useCtrlKeys",
+    "vim.useSystemClipboard",
+    "workbench.tree.indent",
+    "workbench.tree.renderIndentGuides",
+    "workbench.colorCustomizations",
+    "editor.acceptSuggestionOnEnter",
+    "vim.smartRelativeLine",
+    "editor.cursorBlinking",
+    "editor.minimap.enabled",
+    "errorLens.messageEnabled",
+    "errorLens.messageBackgroundMode",
+    "errorLens.messageTemplate",
+    "errorLens.gutterIconSet",
+    "errorLens.gutterIconsEnabled",
+    "catppuccin.accentColor",
+    "terminal.integrated.fontSize",
+    "emmet.includeLanguages"
+  ],
+  "editor.fontFamily": "'JetBrainsMonoNL Nerd Font'",
+  "vim.normalModeKeyBindingsNonRecursive": [
+    // navigation
+    // switch b/w buffers
+    {
+      "before": ["<S-h>"],
+      // "commands": [":bprevious"]
+      "commands": ["workbench.action.previousEditorInGroup"]
+    },
+    {
+      "before": ["<S-l>"],
+      // "commands": [":bnext"]
+      "commands": ["workbench.action.nextEditorInGroup"]
+    },
+    // splits
+    {
+      "before": ["leader", "v"],
+      "commands": [":vsplit"]
+    },
+    {
+      "before": ["leader", "s"],
+      "commands": [":split"]
+    },
+    // panes
+    {
+      "before": ["leader", "h"],
+      "commands": ["workbench.action.focusLeftGroup"]
+    },
+    {
+      "before": ["leader", "j"],
+      "commands": ["workbench.action.focusBelowGroup"]
+    },
+    {
+      "before": ["leader", "k"],
+      "commands": ["workbench.action.focusAboveGroup"]
+    },
+    {
+      "before": ["leader", "l"],
+      "commands": ["workbench.action.focusRightGroup"]
+    },
+    // NICE TO HAVE
+    {
+      "before": ["leader", "w"],
+      "commands": [":w!"]
+    },
+    {
+      "before": ["leader", "q"],
+      "commands": [":q!"]
+    },
+    {
+      "before": ["leader", "x"],
+      "commands": [":x!"]
+    },
+    {
+      "before": ["[", "d"],
+      "commands": ["editor.action.marker.prev"]
+    },
+    {
+      "before": ["]", "d"],
+      "commands": ["editor.action.marker.next"]
+    },
+    {
+      "before": ["<leader>", "c", "a"],
+      "commands": ["editor.action.quickFix"]
+    },
+    {
+      "before": ["leader", "p"],
+      "commands": ["workbench.action.quickOpen"]
+    },
+    {
+      "before": ["leader", "c", "f"],
+      "commands": ["editor.action.formatDocument"]
+    },
+    {
+      "before": ["g", "h"],
+      "commands": ["editor.action.showDefinitionPreviewHover"]
+    },
+    {
+      "before": ["g", "c", "c"],
+      "commands": ["editor.action.commentLine"]
+    },
+    // {
+    //   "before": ["<leader>", "e"],
+    //   "commands": ["workbench.view.explorer"],
+    // },
+    // { "before": ["<A-n>"], "commands": ["editor.action.moveLinesDownAction"] },
+    // { "before": ["<A-p>"], "commands": ["editor.action.moveLinesUpAction"] }
+    // { "before": ["<C-J>"], "commands": ["editor.action.moveLinesDownAction"] },
+    // { "before": ["<C-K>"], "commands": ["editor.action.moveLinesUpAction"] }
+    // { "before": ["leader", "f", "f"], "commands": ["periscope.search"] },
+    {
+      "before": ["leader", "f", "f"],
+      "commands": ["find-it-faster.findFiles"]
+    },
+    {
+      "before": ["leader", "f", "w"],
+      "commands": ["find-it-faster.findWithinFiles"]
+    },
+    {
+      "before": ["leader", "f", "o"],
+      "commands": ["find-it-faster.resumeSearch"]
+    },
+    {
+      "before": ["leader", "f", "t"],
+      "commands": ["find-it-faster.findWithinFilesWithType"]
+    }
+  ],
+  "vim.visualModeKeyBindings": [
+    // Stay in visual mode while indenting
+    {
+      "before": ["<"],
+      "commands": ["editor.action.outdentLines"]
+    },
+    {
+      "before": [">"],
+      "commands": ["editor.action.indentLines"]
+    },
+    // Move selected lines while staying in visual mode
+    {
+      "before": ["J"],
+      "commands": ["editor.action.moveLinesDownAction"]
+    },
+    {
+      "before": ["K"],
+      "commands": ["editor.action.moveLinesUpAction"]
+    },
+    // toggle comment selection
+    {
+      "before": ["g", "c"],
+      "commands": ["editor.action.commentLine"]
+    }
+  ],
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "vim.leader": "<Space>",
+  "vim.highlightedyank.color": "#a9dc7660",
+  "vim.highlightedyank.duration": 150,
+  "vim.highlightedyank.enable": true,
+  "vim.hlsearch": true,
+  "vim.useCtrlKeys": true,
+  "vim.useSystemClipboard": true,
+  "workbench.tree.indent": 12,
+  "workbench.tree.renderIndentGuides": "always",
+  "workbench.colorCustomizations": {
+    "tree.indentGuidesStroke": "#ffa600",
+    "tree.inactiveIndentGuidesStroke": "#5d5700"
+  },
+  "editor.acceptSuggestionOnEnter": "off",
+  "vim.smartRelativeLine": true,
+  "editor.cursorBlinking": "solid",
+  "editor.minimap.enabled": false,
+  "errorLens.messageEnabled": true,
+  "errorLens.messageBackgroundMode": "message",
+  "errorLens.messageTemplate": " $message ‎",
+  "errorLens.gutterIconSet": "squareRounded",
+  "errorLens.gutterIconsEnabled": true,
+  "catppuccin.accentColor": "lavender",
+  "vim.insertModeKeyBindingsNonRecursive": [],
+  "emmet.includeLanguages": {
+    "HTML (Embedded Elixir)": "html",
+    "HEEx": "html",
+    "html-eex": "html",
+    "phoenix-heex": "html",
+    "cshtml": "html"
+  }
+}
