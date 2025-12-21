@@ -1,0 +1,73 @@
+{
+    "[csharp]": {
+        "editor.defaultFormatter": "csharpier.csharpier-vscode"
+    },
+    "workbench.startupEditor": "none",
+    "workbench.iconTheme": "vscode-icons",
+    "explorer.compactFolders": false,
+    "csharpextensions.useFileScopedNamespace": true,
+    "terminal.integrated.enableMultiLinePasteWarning": false,
+    "csharpier.dev.disableCSharpierServer": true,
+    "dotnet.server.useOmnisharp": true,
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "catppuccin.accentColor": "lavender",
+    "explorer.confirmDelete": false,
+    "vim.smartRelativeLine": true,
+    "editor.cursorBlinking": "solid",
+    "editor.minimap.enabled": false,
+    "errorLens.messageEnabled": true,
+    "errorLens.messageBackgroundMode": "message",
+    "errorLens.messageTemplate": " $message ‎",
+    "errorLens.gutterIconsEnabled": true,
+    "errorLens.gutterIconSet": "squareRounded",
+    "periscope.rgMenuActions": [],
+    "periscope.rgGlobExcludes": [
+        "/bin",
+        "/obj"
+    ],
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        },
+        "Command Prompt": {
+            "path": [
+                "${env:windir}\\Sysnative\\cmd.exe",
+                "${env:windir}\\System32\\cmd.exe"
+            ],
+            "args": [],
+            "icon": "terminal-cmd"
+        },
+        "Git Bash": {
+            "source": "Git Bash"
+        },
+        "Windows PowerShell": {
+            "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+        }
+    },
+    "dotnet.formatting.organizeImportsOnFormat": true,
+    "debug.onTaskErrors": "debugAnyway",
+    "workbench.colorTheme": "Catppuccin Macchiato",
+    "workbench.activityBar.location": "top",
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[jsonc]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[markdown]": {
+        "editor.defaultFormatter": "yzhang.markdown-all-in-one"
+    },
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+}
